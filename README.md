@@ -21,6 +21,13 @@ docker run --rm -p 6565:6565 \
 # open http://localhost:6565
 ```
 
+Prebuilt multi-arch images (amd64 + arm64) are published to GHCR by
+`.github/workflows/image.yml` on every push to `main` and on `vN.N.N` tags:
+
+```sh
+docker run --rm -p 6565:6565 ghcr.io/<owner>/varia-brotway:latest
+```
+
 ## Env
 
 | Var | Default | Purpose |
